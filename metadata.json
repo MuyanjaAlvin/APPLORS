@@ -1,0 +1,6 @@
+{
+  "name": "KACINEMA",
+  "description": "Premium movie streaming platform with stunning UI, offline downloads, personalized AI recommendations, and creator metrics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
